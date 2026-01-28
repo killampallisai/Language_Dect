@@ -1,0 +1,10 @@
+Technology,Category,Detected
+Java,Primary,YES
+PHP,Primary,YES
+Ruby,Primary,YES
+Python,Primary,YES
+Rust,Primary,YES
+Go,Primary,YES
+.NET,Primary,YES
+Node.js,Primary,YES
+Docker,Containerization,YES
